@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper listed under preferred-citation."
+title: "compressive-sensing-full-field-vibration"
+type: software
+authors:
+  - family-names: "Jana"
+    given-names: "Debasish"
+  - family-names: "Nagarajaiah"
+    given-names: "Satish"
+license: MIT
+repository-code: "https://github.com/djdebasish93/compressive-sensing-full-field-vibration"
+preferred-citation:
+  type: article
+  title: "Physics-Guided Real-Time Full-Field Vibration Response Estimation from Sparse Measurements Using Compressive Sensing"
+  authors:
+    - family-names: "Jana"
+      given-names: "Debasish"
+    - family-names: "Nagarajaiah"
+      given-names: "Satish"
+  journal: "Sensors"
+  volume: "23"
+  issue: "1"
+  start: "384"
+  year: 2023
+  doi: "10.3390/s23010384"
